@@ -1,0 +1,9 @@
+{
+  "id": "regulation-gap-analysis",
+  "displayName": "Gap 分析",
+  "prerequisites": ["regulatory-mapping"],
+  "acceptedInputs": ["confirmed_mapping", "regulatory_obligation", "internal_policy_clause", "source_evidence"],
+  "requiredOutputs": ["gap_items.json", "page_report", "markdown_report", "html_report", "high_risk_gap_list"],
+  "satisfaction": ["满足", "部分满足", "未满足"],
+  "riskLevels": ["高", "中", "低"]
+}

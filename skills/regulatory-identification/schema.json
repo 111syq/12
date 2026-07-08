@@ -1,0 +1,7 @@
+{
+  "id": "regulatory-identification",
+  "displayName": "监管识别",
+  "acceptedInputs": ["url", "uploaded_file", "regulator", "date_range", "pasted_text"],
+  "requiredOutputs": ["regulatory_document", "source_evidence", "classification", "structured_summary"],
+  "categories": ["资本管理", "消费者保护", "数据治理", "反洗钱", "关联交易", "信息科技", "外汇管理"]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "regulatory-internalization-agent-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A productized demo of a regulatory internalization agent platform.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "seed": "node scripts/seed-state.mjs",
+    "typecheck": "node scripts/typecheck.mjs",
+    "lint": "node scripts/lint.mjs",
+    "test": "node --test --test-concurrency=1 tests/unit.test.mjs tests/integration.test.mjs",
+    "integration": "node --test --test-concurrency=1 tests/integration.test.mjs",
+    "build": "node scripts/build.mjs",
+    "e2e": "NODE_PATH=/Users/qiuqiu/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules node tests/e2e.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "id": "remediation-implementation",
+  "displayName": "整改落地",
+  "prerequisites": ["regulation-gap-analysis"],
+  "acceptedInputs": ["gap_items", "task_plan", "target_timeline"],
+  "requiredOutputs": ["remediation_plan", "policy_drafts", "remediation_items.json", "task_list", "control_point_design"],
+  "dimensions": ["制度", "流程", "系统", "控制点"],
+  "aiDraftDisclaimer": "本内容由 AI 辅助生成，须经法律合规部门审查后使用。"
+}

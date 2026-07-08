@@ -1,0 +1,7 @@
+{
+  "id": "regulatory-decomposer",
+  "displayName": "监管解读",
+  "prerequisites": ["regulatory-identification"],
+  "acceptedInputs": ["regulatory_document", "source_evidence", "original_text"],
+  "requiredOutputs": ["regulatory_intent", "regulatory_requirement", "applicable_scope", "operating_requirement", "inspection_focus"]
+}

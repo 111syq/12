@@ -1,0 +1,76 @@
+{
+  "migrationBatchId": "MIG-2026-07-07-002",
+  "generatedAt": "2026-07-07T12:00:00+08:00",
+  "items": [
+    {
+      "source": "https://regulation.zeabur.app/",
+      "sourceType": "public_html",
+      "entityType": "legacy_demo_public_page",
+      "recordCount": 1,
+      "migrated": true,
+      "targetModel": "meta.onlineDemoObserved",
+      "isDemo": true,
+      "hasOriginalText": true,
+      "hasClauses": true,
+      "hasSourceUrl": true,
+      "hasStructuredResult": false,
+      "omissionReason": "Only public static page content was exposed."
+    },
+    {
+      "source": "src/domain/seed.mjs",
+      "sourceType": "seed",
+      "entityType": "RegulationDocument",
+      "recordCount": 1,
+      "migrated": true,
+      "targetModel": "regulatoryDocuments",
+      "isDemo": true,
+      "hasOriginalText": true,
+      "hasClauses": true,
+      "hasSourceUrl": true,
+      "hasStructuredResult": true,
+      "omissionReason": ""
+    },
+    {
+      "source": "src/domain/seed.mjs",
+      "sourceType": "seed",
+      "entityType": "InternalPolicyClause",
+      "recordCount": 40,
+      "migrated": true,
+      "targetModel": "internalPolicyClauses",
+      "isDemo": true,
+      "hasOriginalText": true,
+      "hasClauses": true,
+      "hasSourceUrl": false,
+      "hasStructuredResult": true,
+      "omissionReason": ""
+    },
+    {
+      "source": "outputs/delivery/TASK-2026-0001",
+      "sourceType": "generated_artifacts",
+      "entityType": "Artifact",
+      "recordCount": 14,
+      "migrated": true,
+      "targetModel": "artifacts",
+      "isDemo": true,
+      "hasOriginalText": true,
+      "hasClauses": true,
+      "hasSourceUrl": true,
+      "hasStructuredResult": true,
+      "omissionReason": ""
+    },
+    {
+      "source": "work/extracted_materials.md",
+      "sourceType": "uploaded_reference",
+      "entityType": "tag_taxonomy",
+      "recordCount": 2283,
+      "migrated": false,
+      "targetModel": "tagTaxonomy",
+      "isDemo": true,
+      "hasOriginalText": false,
+      "hasClauses": false,
+      "hasSourceUrl": false,
+      "hasStructuredResult": false,
+      "omissionReason": "标签基准已知，明细数据尚未导入。"
+    }
+  ]
+}
